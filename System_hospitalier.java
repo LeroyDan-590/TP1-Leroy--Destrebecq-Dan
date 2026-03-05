@@ -34,13 +34,11 @@ public class System_hospitalier {
     }
 
     private String analyserRequete(Requête requête) {
-        
+      /*Recupere une requete et retourne une requete analysée*/  
         return "requête analysée";
     }
 
     private String comparerDonnes() {
-        
+      /*Retourne si un cluster est trouvé*/  
         return "Cluster trouvé";
     }
-
-}
